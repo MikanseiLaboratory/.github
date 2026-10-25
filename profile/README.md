@@ -20,6 +20,7 @@
 2026年3月現在、全メンバーが放送・配信・IT業界の第一線で活動するプロフェッショナルであり、本業の傍ら、技術的探求と現場の最適化を目的として参画しています。
 
 **[Mikansei Laboratory](https://mikanseilaboratory.github.io/)** is Broadcast/Streaming tool and hardware Research & Development community based in Japan.
+We aim to ship open-source tools that is not complete, but still functional and helpful for productions.
 
 **公式X / Official X:** [@MikanseiDev](https://x.com/MikanseiDev)
 
@@ -52,23 +53,17 @@
 **[omt-community-tools](https://github.com/MikanseiLaboratory/omt-community-tools/)**  
 - **Description:** OpenMediaTransport(OMT) オペレーションサポートアプリ。スタジオモニター、テスト信号送出ソフトウェアなど。
 
-**[omt-obs-plugin](https://github.com/MikanseiLaboratory/omt-obs-plugin/)**  
-- **Description:** OBS用OMTプラグイン。フィルタ出力、PRV&PGM出力対応。
+#### StreamDeck Plugins
 
-**[aviutl2-omt-output](https://github.com/MikanseiLaboratory/aviutl2-omt-output/)**  
-- **Description:** AviUtl2 OMTライブ出力プラグイン。
+**[streamdeck-obs-websocket](https://github.com/MikanseiLaboratory/streamdeck-obs-websocket)**  
+- **Description:** OBS WebSocket用StreamDeckプラグイン
 
-**[aviutl2-network-video-output](https://github.com/MikanseiLaboratory/aviutl2-network-video-output/)**  
-- **Description:** AviUtl2 NDIライブ出力プラグイン。
+**[streamdeck-studiocoast-vmix](https://github.com/MikanseiLaboratory/streamdeck-studiocoast-vmix)**  
+- **Description:** vMix用StreamDeckプラグイン(TCP API)
 
-**[openfx-omt-plugin](https://github.com/MikanseiLaboratory/openfx-omt-plugin/)**  
-- **Description:** DaVinci Resolve向けOpenFX OMT送出フィルタープラグイン。
+**[streamdeck-bmd-hyperdeck](https://github.com/MikanseiLaboratory/streamdeck-bmd-hyperdeck)**  
+- **Description:** Blackmagic Design HyperDeck用StreamDeckプラグイン
 
-**[openfx-network-video-plugin](https://github.com/MikanseiLaboratory/openfx-network-video-plugin/)**  
-- **Description:** DaVinci Resolve向けOpenFX NDI送出フィルタープラグイン。
-
-**[unity-omt](https://github.com/MikanseiLaboratory/unity-omt)**  
-- **Description:** Unity向けにOMT送受信機能を追加するPackage
 
 #### Libraries
 
@@ -93,7 +88,7 @@
 ---
 
 ### 🛠️ Tech Stack
-- **Language:** Rust / Go / C# / TypeScript
+- **Language:** Rust / Go / C# / Swift / TypeScript
 - **Frameworks:** Embassy / tokio / React / Hono 
 
 ---
