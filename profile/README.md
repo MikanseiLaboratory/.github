@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mikansei.dev/"><img src="https://img.shields.io/badge/mikansei.dev-0F172A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website"></a>
+  <a href="https://mikansei.dev/"><img src="https://img.shields.io/badge/mikansei.dev-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://x.com/MikanseiDev"><img src="https://img.shields.io/badge/@MikanseiDev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://github.com/MikanseiLaboratory"><img src="https://img.shields.io/badge/MikanseiLaboratory-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
@@ -18,7 +18,7 @@
   <a href="https://github.com/MikanseiLaboratory/eiviz"><img src="https://img.shields.io/badge/eiviz-111827?style=for-the-badge&logo=github&logoColor=white" alt="eiviz"></a>
   <a href="https://github.com/MikanseiLaboratory/iryx-manuals"><img src="https://img.shields.io/badge/Iryx-111827?style=for-the-badge&logo=github&logoColor=white" alt="Iryx"></a>
   <a href="https://mikansei.dev/products/"><img src="https://img.shields.io/badge/ATEM%20IP%20Control%20Panel-111827?style=for-the-badge&logo=blackmagicdesign&logoColor=white" alt="ATEM IP Control Panel"></a>
-  <img src="https://img.shields.io/badge/SDI%20to%20OMT%20Encoder-111827?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="SDI to OMT Encoder">
+  <img src="https://img.shields.io/badge/SDI%20to%20OMT%20Encoder-111827?style=for-the-badge" alt="SDI to OMT Encoder">
   <a href="https://github.com/MikanseiLaboratory/productiondeck"><img src="https://img.shields.io/badge/ProductionDeck-111827?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="ProductionDeck"></a>
   <br>
   <a href="https://github.com/MikanseiLaboratory/vmix-utility"><img src="https://img.shields.io/badge/vmix--utility-10B981?style=for-the-badge&logo=github&logoColor=white" alt="vmix-utility"></a>
