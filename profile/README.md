@@ -36,7 +36,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[Iryx](https://mikansei.dev/products/iryx.html)** | Dedicated vMix control panel. | Hardware |
+| **[Iryx](https://github.com/MikanseiLaboratory/manuals/tree/main/iryx)** | Dedicated vMix control panel. | Hardware |
 | **ATEM IP Control Panel** | Blackmagic Design ATEM control panel. | Hardware |
 | **SDI to OMT Encoder** | SDI/HDMI to OMT encoder. | Hardware |
 | **[ProductionDeck](https://github.com/MikanseiLaboratory/productiondeck)** | Open-source Stream Deck-compatible hardware. | Rust |
