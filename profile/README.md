@@ -1,104 +1,67 @@
-# 未完成成果物研究所 / Mikansei Laboratory
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=white" />
+  <a href="https://mikansei.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://mikansei.dev/logo.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://mikansei.dev/logo-dark.png">
+      <img src="https://mikansei.dev/logo-dark.png" width="160" alt="Mikansei Laboratory">
+    </picture>
+  </a>
 </p>
 
-
----
-
-### 🏛️ About
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/257011161?s=200&v=4" />
+  <a href="https://mikansei.dev/"><img src="https://img.shields.io/badge/mikansei.dev-0F172A?style=for-the-badge&logo=githubpages&logoColor=white" alt="Website"></a>
+  <a href="https://x.com/MikanseiDev"><img src="https://img.shields.io/badge/@MikanseiDev-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://github.com/MikanseiLaboratory"><img src="https://img.shields.io/badge/MikanseiLaboratory-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
-**[未完成成果物研究所](https://mikanseilaboratory.github.io/)** は、配信プロダクション向けツールおよびハードウェア機材の研究開発を行う技術者コミュニティです。  
+<p align="center">
+  <a href="https://github.com/MikanseiLaboratory/eiviz"><img src="https://img.shields.io/badge/eiviz-111827?style=for-the-badge&logo=github&logoColor=white" alt="eiviz"></a>
+  <a href="https://github.com/MikanseiLaboratory/iryx-manuals"><img src="https://img.shields.io/badge/Iryx-111827?style=for-the-badge&logo=github&logoColor=white" alt="Iryx"></a>
+  <a href="https://mikansei.dev/products/"><img src="https://img.shields.io/badge/ATEM%20IP%20Control%20Panel-111827?style=for-the-badge&logo=blackmagicdesign&logoColor=white" alt="ATEM IP Control Panel"></a>
+  <img src="https://img.shields.io/badge/SDI%20to%20OMT%20Encoder-111827?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="SDI to OMT Encoder">
+  <a href="https://github.com/MikanseiLaboratory/productiondeck"><img src="https://img.shields.io/badge/ProductionDeck-111827?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="ProductionDeck"></a>
+  <br>
+  <a href="https://github.com/MikanseiLaboratory/vmix-utility"><img src="https://img.shields.io/badge/vmix--utility-10B981?style=for-the-badge&logo=github&logoColor=white" alt="vmix-utility"></a>
+  <a href="https://github.com/MikanseiLaboratory/omt-community-tools"><img src="https://img.shields.io/badge/OMT%20Community%20Tools-10B981?style=for-the-badge&logo=github&logoColor=white" alt="OMT Community Tools"></a>
+  <br>
+  <a href="https://github.com/MikanseiLaboratory/streamdeck-obs-websocket"><img src="https://img.shields.io/badge/streamdeck--obs--websocket-2563EB?style=for-the-badge&logo=elgato&logoColor=white" alt="streamdeck-obs-websocket"></a>
+  <a href="https://github.com/MikanseiLaboratory/streamdeck-studiocoast-vmix"><img src="https://img.shields.io/badge/streamdeck--studiocoast--vmix-2563EB?style=for-the-badge&logo=elgato&logoColor=white" alt="streamdeck-studiocoast-vmix"></a>
+  <a href="https://github.com/MikanseiLaboratory/streamdeck-bmd-hyperdeck"><img src="https://img.shields.io/badge/streamdeck--bmd--hyperdeck-2563EB?style=for-the-badge&logo=elgato&logoColor=white" alt="streamdeck-bmd-hyperdeck"></a>
+  <br>
+  <a href="https://github.com/MikanseiLaboratory/vmix-rs"><img src="https://img.shields.io/badge/vmix--rs-7C3AED?style=for-the-badge&logo=rust&logoColor=white" alt="vmix-rs"></a>
+  <a href="https://github.com/MikanseiLaboratory/vmx-rs"><img src="https://img.shields.io/badge/vmx--rs-7C3AED?style=for-the-badge&logo=rust&logoColor=white" alt="vmx-rs"></a>
+  <a href="https://github.com/MikanseiLaboratory/openmediatransport-rs"><img src="https://img.shields.io/badge/openmediatransport--rs-7C3AED?style=for-the-badge&logo=rust&logoColor=white" alt="openmediatransport-rs"></a>
+  <br>
+  <a href="https://github.com/MikanseiLaboratory/StreamDeckPluginSharp"><img src="https://img.shields.io/badge/StreamDeckPluginSharp-7C3AED?style=for-the-badge&logo=dotnet&logoColor=white" alt="StreamDeckPluginSharp"></a>
+  <a href="https://github.com/MikanseiLaboratory/StreamDeckPluginRust"><img src="https://img.shields.io/badge/StreamDeckPluginRust-7C3AED?style=for-the-badge&logo=rust&logoColor=white" alt="StreamDeckPluginRust"></a>
+  <a href="https://github.com/MikanseiLaboratory/streamdeck-pi-client"><img src="https://img.shields.io/badge/streamdeck--pi--client-7C3AED?style=for-the-badge&logo=npm&logoColor=white" alt="streamdeck-pi-client"></a>
+</p>
 
-「完成」の一歩手前にある、荒削りながらも本質的な課題解決を目的としています。  
-2026年3月現在、全メンバーが放送・配信・IT業界の第一線で活動するプロフェッショナルであり、本業の傍ら、技術的探求と現場の最適化を目的として参画しています。
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,go,cs,swift,ts,tauri,react" alt="Languages and frameworks">
+</p>
 
-**[Mikansei Laboratory](https://mikanseilaboratory.github.io/)** is Broadcast/Streaming tool and hardware Research & Development community based in Japan.
-We aim to ship open-source tools that is not complete, but still functional and helpful for productions.
+<p align="center">
+  <a href="https://embassy.dev/"><img src="https://img.shields.io/badge/Embassy-111827?style=for-the-badge&logo=rust&logoColor=white" alt="Embassy"></a>
+  <a href="https://tokio.rs/"><img src="https://img.shields.io/badge/tokio-000000?style=for-the-badge&logo=tokio&logoColor=white" alt="tokio"></a>
+  <a href="https://hono.dev/"><img src="https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white" alt="Hono"></a>
+</p>
 
-**公式X / Official X:** [@MikanseiDev](https://x.com/MikanseiDev)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MikanseiLaboratory&theme=tokyonight" width="340" alt="Mikansei Laboratory stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MikanseiLaboratory&theme=tokyonight" width="340" alt="Mikansei Laboratory top languages by repository">
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/FlowingSPDG"><img src="https://github.com/FlowingSPDG.png?size=200" width="96" alt="Shugo Kawamura (FlowingSPDG)"></a>
+  <a href="https://github.com/mizuyoukanao"><img src="https://github.com/mizuyoukanao.png?size=200" width="96" alt="mizuyoukan (mizuyoukanao)"></a>
+</p>
 
-### 📡 Products & Hardwares
+<p align="center">
+  <a href="https://github.com/FlowingSPDG"><img src="https://img.shields.io/badge/FlowingSPDG-Founder%20%2F%20Lead%20Architect%20%2F%20Engineer-111827?style=for-the-badge&logo=github&logoColor=white" alt="FlowingSPDG - Founder / Lead Architect / Engineer"></a>
+  <a href="https://github.com/mizuyoukanao"><img src="https://img.shields.io/badge/mizuyoukanao-Engineer-111827?style=for-the-badge&logo=github&logoColor=white" alt="mizuyoukanao - Engineer"></a>
+</p>
 
-#### Products
-
-**[eiviz](https://github.com/MikanseiLaboratory/eiviz)** — Next-generation software vision mixer  
-- **Description:** 現代の技術とUIで開発する次世代の映像スイッチャーソフトウェア。vMixやOBS-Studioのオペレーターのオペレーションを更に1段階押し上げる自由度を提供。オープンコア
-
-**[Iryx](https://github.com/MikanseiLaboratory/iryx-manuals)** — vMix Control panel  
-- **Description:** vMixとの通信・制御を行う専用コントロールパネル。鋭意開発中。2026年内販売予定
-
-**ATEM IP Control Panel** — Blackmagic Design ATEM Small IP Control panel  
-- **Description:** Blackmagic Design ATEMをPC不要で制御するコントロールパネル。鋭意開発中。2026年内販売予定
-
-**SDI to OMT Encoder** — SDI/HDMI to OMT Encoder  
-- **Description:** SDIやHDMIで入力された映像・音声をOMT(OpenMediaTransport)へエンコードするハードウェア。鋭意開発中。
-
-**[ProductionDeck](https://github.com/MikanseiLaboratory/productiondeck)** — StreamDeck compatible hardware  
-- **Description:** StreamDeckのUSB HIDと互換性があるRaspberry Pi picoファームウェア
-
-#### Softwares
-
-**[vmix-utility](https://github.com/MikanseiLaboratory/vmix-utility/)**  
-- **Description:** vMix管理・オペレーションサポートアプリ。 StreamDeckのボタン用URL生成、Blankの自動生成など。
-
-**[omt-community-tools](https://github.com/MikanseiLaboratory/omt-community-tools/)**  
-- **Description:** OpenMediaTransport(OMT) オペレーションサポートアプリ。スタジオモニター、テスト信号送出ソフトウェアなど。
-
-#### StreamDeck Plugins
-
-**[streamdeck-obs-websocket](https://github.com/MikanseiLaboratory/streamdeck-obs-websocket)**  
-- **Description:** OBS WebSocket用StreamDeckプラグイン
-
-**[streamdeck-studiocoast-vmix](https://github.com/MikanseiLaboratory/streamdeck-studiocoast-vmix)**  
-- **Description:** vMix用StreamDeckプラグイン(TCP API)
-
-**[streamdeck-bmd-hyperdeck](https://github.com/MikanseiLaboratory/streamdeck-bmd-hyperdeck)**  
-- **Description:** Blackmagic Design HyperDeck用StreamDeckプラグイン
-
-
-#### Libraries
-
-**[vmix-rs](https://github.com/MikanseiLaboratory/vmix-rs/)**  
-- **Description:** vMix APIとの通信を抽象化するRustクレート
-
-**[vmx-rs](https://github.com/MikanseiLaboratory/vmx-rs/)**  
-- **Description:** vMixで扱われるVMX1コーデックのRust実装。wgpu対応
-
-**[openmediatransport-rs](https://github.com/MikanseiLaboratory/openmediatransport-rs)**  
-- **Description:** OMT(OpenMediaTransport)のRust実装
-
-**[StreamDeckPluginSharp](https://github.com/MikanseiLaboratory/StreamDeckPluginSharp)**  
-- **Description:** StreamDeckプラグインのWebSocket接続やPropertyInspectorの同期を自動的に行うC# SDK [NuGet](https://www.nuget.org/packages/StreamDeckPluginSharp)
-
-**[StreamDeckPluginRust](https://github.com/MikanseiLaboratory/StreamDeckPluginRust)**  
-- **Description:** StreamDeckプラグインのWebSocket接続やPropertyInspectorの同期を自動的に行うRust SDK [crates.io](https://crates.io/crates/streamdeck-plugin)
-
-**[streamdeck-pi-client](https://github.com/MikanseiLaboratory/streamdeck-pi-client)**  
-- **Description:** StreamDeckプラグインのPropertyInspectorをReact hooksで自動的に同期するnpmパッケージ [npmjs.com](https://www.npmjs.com/package/@mikanseilaboratory/streamdeck-pi-client)
-
----
-
-### 🛠️ Tech Stack
-- **Language:** Rust / Go / C# / Swift / TypeScript
-- **Frameworks:** Embassy / tokio / React / Hono 
-
----
-
-### 👥 Members
-- **Shugo Kawamura[FlowingSPDG]** ([@FlowingSPDG](https://github.com/FlowingSPDG)) - *Founder / lead architect / Engineer*
-- **mizuyoukan** ([@mizuyoukanao](https://github.com/mizuyoukanao)) - *Engineer*
-
----
-
-<p align="right">
-  <i>Unfinished, but functional.</i>
+<p align="center">
+  <img src="https://img.shields.io/badge/Unfinished%2C%20but%20functional.-111827?style=for-the-badge" alt="Unfinished, but functional.">
 </p>
