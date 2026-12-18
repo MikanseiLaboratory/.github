@@ -22,12 +22,43 @@
   </p>
 </div>
 
-## Open Source
+## Projects
 
-- **[eiviz](https://github.com/MikanseiLaboratory/eiviz)** — Software vision mixer with unlimited M/E. <sub>Rust · WGPU</sub>
-- **[vmix-utility](https://github.com/MikanseiLaboratory/vmix-utility)** — vMix management and operations support app. <sub>TypeScript</sub>
-- **[OMT Community Tools](https://github.com/MikanseiLaboratory/omt-community-tools)** — Tools for OpenMediaTransport. <sub>Rust</sub>
-- **[ProductionDeck](https://github.com/MikanseiLaboratory/productiondeck)** — Open-source Stream Deck-compatible hardware. <sub>Rust · RP2040</sub>
+### Products
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| 📌 **[eiviz](https://github.com/MikanseiLaboratory/eiviz)** | Software vision mixer with unlimited M/E. | Rust |
+| **[Iryx](https://mikansei.dev/products/iryx.html)** | Dedicated vMix control panel. | Hardware |
+| **ATEM IP Control Panel** | Blackmagic Design ATEM control panel. | Hardware |
+| **SDI to OMT Encoder** | SDI/HDMI to OMT encoder. | Hardware |
+| **[ProductionDeck](https://github.com/MikanseiLaboratory/productiondeck)** | Open-source Stream Deck-compatible hardware. | Rust |
+
+### Software
+
+| Project | Description | Language |
+| --- | --- | --- |
+| 📌 **[vmix-utility](https://github.com/MikanseiLaboratory/vmix-utility)** | vMix management and operations support app. | TypeScript |
+| 📌 **[OMT Community Tools](https://github.com/MikanseiLaboratory/omt-community-tools)** | Tools for OpenMediaTransport. | Rust |
+
+### Stream Deck Plugins
+
+| Project | Description | Language |
+| --- | --- | --- |
+| **[streamdeck-obs-websocket](https://github.com/MikanseiLaboratory/streamdeck-obs-websocket)** | OBS WebSocket plugin for Stream Deck. | Rust |
+| 📌 **[streamdeck-studiocoast-vmix](https://github.com/MikanseiLaboratory/streamdeck-studiocoast-vmix)** | vMix (TCP API) plugin for Stream Deck. | Rust |
+| **[streamdeck-bmd-hyperdeck](https://github.com/MikanseiLaboratory/streamdeck-bmd-hyperdeck)** | Blackmagic Design HyperDeck plugin for Stream Deck. | Rust |
+
+### Libraries
+
+| Project | Description | Language |
+| --- | --- | --- |
+| **[vmix-rs](https://github.com/MikanseiLaboratory/vmix-rs)** | Rust library for the vMix API. | Rust |
+| **[vmx-rs](https://github.com/MikanseiLaboratory/vmx-rs)** | VMX1 codec implementation with WGPU support. | Rust |
+| 📌 **[openmediatransport-rs](https://github.com/MikanseiLaboratory/openmediatransport-rs)** | OpenMediaTransport implementation for Rust. | Rust |
+| **[StreamDeckPluginSharp](https://github.com/MikanseiLaboratory/StreamDeckPluginSharp)** | C# Stream Deck plugin SDK. | C# |
+| **[StreamDeckPluginRust](https://github.com/MikanseiLaboratory/StreamDeckPluginRust)** | Rust Stream Deck plugin SDK. | Rust |
+| **[streamdeck-pi-client](https://github.com/MikanseiLaboratory/streamdeck-pi-client)** | React bindings for Stream Deck Property Inspectors. | TypeScript |
 
 <p align="right">
   <a href="https://github.com/orgs/MikanseiLaboratory/repositories"><strong>Browse all repositories →</strong></a>
