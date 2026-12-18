@@ -24,30 +24,36 @@
 
 ## Projects
 
-### Products
+### Software
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| 📌 **[eiviz](https://github.com/MikanseiLaboratory/eiviz)** | Software vision mixer with unlimited M/E. | Rust |
+| **[eiviz](https://github.com/MikanseiLaboratory/eiviz)** | Software vision mixer with unlimited M/E. | Rust |
+| **[vmix-utility](https://github.com/MikanseiLaboratory/vmix-utility)** | vMix management and operations support app. | TypeScript |
+| **[OMT Community Tools](https://github.com/MikanseiLaboratory/omt-community-tools)** | Tools for OpenMediaTransport. | Rust |
+
+### Hardware
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
 | **[Iryx](https://mikansei.dev/products/iryx.html)** | Dedicated vMix control panel. | Hardware |
 | **ATEM IP Control Panel** | Blackmagic Design ATEM control panel. | Hardware |
 | **SDI to OMT Encoder** | SDI/HDMI to OMT encoder. | Hardware |
 | **[ProductionDeck](https://github.com/MikanseiLaboratory/productiondeck)** | Open-source Stream Deck-compatible hardware. | Rust |
 
-### Software
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| 📌 **[vmix-utility](https://github.com/MikanseiLaboratory/vmix-utility)** | vMix management and operations support app. | TypeScript |
-| 📌 **[OMT Community Tools](https://github.com/MikanseiLaboratory/omt-community-tools)** | Tools for OpenMediaTransport. | Rust |
-
 ### Stream Deck Plugins
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[streamdeck-obs-websocket](https://github.com/MikanseiLaboratory/streamdeck-obs-websocket)** | OBS WebSocket plugin for Stream Deck. | Rust |
-| 📌 **[streamdeck-studiocoast-vmix](https://github.com/MikanseiLaboratory/streamdeck-studiocoast-vmix)** | vMix (TCP API) plugin for Stream Deck. | Rust |
-| **[streamdeck-bmd-hyperdeck](https://github.com/MikanseiLaboratory/streamdeck-bmd-hyperdeck)** | Blackmagic Design HyperDeck plugin for Stream Deck. | Rust |
+| **[streamdeck-studiocoast-vmix](https://github.com/MikanseiLaboratory/streamdeck-studiocoast-vmix)** | vMix (TCP API) control. | Rust |
+| **[streamdeck-bmd-atem](https://github.com/MikanseiLaboratory/streamdeck-bmd-atem)** | Blackmagic Design ATEM control. | Rust |
+| **[streamdeck-obs-websocket](https://github.com/MikanseiLaboratory/streamdeck-obs-websocket)** | OBS WebSocket control. | Rust |
+| **[streamdeck-roland-v160hd](https://github.com/MikanseiLaboratory/streamdeck-roland-v160hd)** | Roland V-160HD control. | Rust |
+| **[streamdeck-roland-v60hd](https://github.com/MikanseiLaboratory/streamdeck-roland-v60hd)** | Roland V-60HD control. | Rust |
+| **[streamdeck-roland-v1-4k](https://github.com/MikanseiLaboratory/streamdeck-roland-v1-4k)** | Roland V-1-4K control. | Rust |
+| **[streamdeck-panasonic-kairos](https://github.com/MikanseiLaboratory/streamdeck-panasonic-kairos)** | Panasonic KAIROS control. | Rust |
+| **[streamdeck-bmd-hyperdeck](https://github.com/MikanseiLaboratory/streamdeck-bmd-hyperdeck)** | Blackmagic Design HyperDeck control. | Rust |
+| **[streamdeck-advanced-http](https://github.com/MikanseiLaboratory/streamdeck-advanced-http)** | Arbitrary HTTP requests. | Go |
 
 ### Libraries
 
@@ -55,7 +61,7 @@
 | :--- | :--- | :--- |
 | **[vmix-rs](https://github.com/MikanseiLaboratory/vmix-rs)** | Rust library for the vMix API. | Rust |
 | **[vmx-rs](https://github.com/MikanseiLaboratory/vmx-rs)** | VMX1 codec implementation with WGPU support. | Rust |
-| 📌 **[openmediatransport-rs](https://github.com/MikanseiLaboratory/openmediatransport-rs)** | OpenMediaTransport implementation for Rust. | Rust |
+| **[openmediatransport-rs](https://github.com/MikanseiLaboratory/openmediatransport-rs)** | OpenMediaTransport implementation for Rust. | Rust |
 | **[StreamDeckPluginSharp](https://github.com/MikanseiLaboratory/StreamDeckPluginSharp)** | C# Stream Deck plugin SDK. | C# |
 | **[StreamDeckPluginRust](https://github.com/MikanseiLaboratory/StreamDeckPluginRust)** | Rust Stream Deck plugin SDK. | Rust |
 | **[streamdeck-pi-client](https://github.com/MikanseiLaboratory/streamdeck-pi-client)** | React bindings for Stream Deck Property Inspectors. | TypeScript |
