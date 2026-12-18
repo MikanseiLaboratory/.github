@@ -16,7 +16,7 @@
 
   <p>
     <a href="https://mikansei.dev/">Website</a> ·
-    <a href="https://github.com/orgs/MikanseiLaboratory/repositories">Repositories</a> ·
+    <a href="https://mikansei.dev/products/">Products</a> ·
     <a href="https://github.com/orgs/MikanseiLaboratory/discussions">Discussions</a> ·
     <a href="https://x.com/MikanseiDev">X</a>
   </p>
