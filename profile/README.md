@@ -9,7 +9,10 @@
 
   <h1>未完成成果物研究所</h1>
   <p><sub>MIKANSEI LABORATORY</sub></p>
-  <p><strong>Broadcast · Stream · Engineering</strong></p>
+  <p>
+    <strong>Broadcast · Stream · Engineering</strong><br>
+    Tools and hardware for live production.
+  </p>
 
   <p>
     <a href="https://mikansei.dev/">Website</a> ·
@@ -42,5 +45,7 @@
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MikanseiLaboratory&theme=default" width="340" alt="Mikansei Laboratory top languages by repository">
   </picture>
 </p>
+
+<p align="center"><sub>Maintained by <a href="https://github.com/FlowingSPDG">@FlowingSPDG</a> and <a href="https://github.com/mizuyoukanao">@mizuyoukanao</a>.</sub></p>
 
 <p align="center"><sub><i>Unfinished, but functional.</i></sub></p>
