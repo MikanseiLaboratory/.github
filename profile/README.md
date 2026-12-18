@@ -27,7 +27,7 @@
 ### Products
 
 | Project | Description | Stack |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | 📌 **[eiviz](https://github.com/MikanseiLaboratory/eiviz)** | Software vision mixer with unlimited M/E. | Rust |
 | **[Iryx](https://mikansei.dev/products/iryx.html)** | Dedicated vMix control panel. | Hardware |
 | **ATEM IP Control Panel** | Blackmagic Design ATEM control panel. | Hardware |
@@ -36,23 +36,23 @@
 
 ### Software
 
-| Project | Description | Language |
-| --- | --- | --- |
+| Project | Description | Stack |
+| :--- | :--- | :--- |
 | 📌 **[vmix-utility](https://github.com/MikanseiLaboratory/vmix-utility)** | vMix management and operations support app. | TypeScript |
 | 📌 **[OMT Community Tools](https://github.com/MikanseiLaboratory/omt-community-tools)** | Tools for OpenMediaTransport. | Rust |
 
 ### Stream Deck Plugins
 
-| Project | Description | Language |
-| --- | --- | --- |
+| Project | Description | Stack |
+| :--- | :--- | :--- |
 | **[streamdeck-obs-websocket](https://github.com/MikanseiLaboratory/streamdeck-obs-websocket)** | OBS WebSocket plugin for Stream Deck. | Rust |
 | 📌 **[streamdeck-studiocoast-vmix](https://github.com/MikanseiLaboratory/streamdeck-studiocoast-vmix)** | vMix (TCP API) plugin for Stream Deck. | Rust |
 | **[streamdeck-bmd-hyperdeck](https://github.com/MikanseiLaboratory/streamdeck-bmd-hyperdeck)** | Blackmagic Design HyperDeck plugin for Stream Deck. | Rust |
 
 ### Libraries
 
-| Project | Description | Language |
-| --- | --- | --- |
+| Project | Description | Stack |
+| :--- | :--- | :--- |
 | **[vmix-rs](https://github.com/MikanseiLaboratory/vmix-rs)** | Rust library for the vMix API. | Rust |
 | **[vmx-rs](https://github.com/MikanseiLaboratory/vmx-rs)** | VMX1 codec implementation with WGPU support. | Rust |
 | 📌 **[openmediatransport-rs](https://github.com/MikanseiLaboratory/openmediatransport-rs)** | OpenMediaTransport implementation for Rust. | Rust |
