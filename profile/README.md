@@ -1,104 +1,88 @@
-# 未完成成果物研究所 / Mikansei Laboratory
+<div align="center">
+  <a href="https://mikansei.dev/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://mikansei.dev/logo.png">
+      <source media="(prefers-color-scheme: light)" srcset="https://mikansei.dev/logo-dark.png">
+      <img src="https://mikansei.dev/logo-dark.png" width="120" alt="Mikansei Laboratory">
+    </picture>
+  </a>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=white" />
-</p>
+  <h1>未完成成果物研究所</h1>
+  <p><sub>MIKANSEI LABORATORY</sub></p>
+  <p>
+    <strong>Broadcast · Stream · Engineering</strong><br>
+    Tools and hardware for live production.
+  </p>
 
+  <p>
+    <a href="https://mikansei.dev/">Website</a> ·
+    <a href="https://mikansei.dev/products/">Products</a> ·
+    <a href="https://github.com/orgs/MikanseiLaboratory/discussions">Discussions</a> ·
+    <a href="https://x.com/MikanseiDev">X</a>
+  </p>
+</div>
 
----
+## Projects
 
-### 🏛️ About
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/257011161?s=200&v=4" />
-</p>
+### Software
 
-**[未完成成果物研究所](https://mikanseilaboratory.github.io/)** は、配信プロダクション向けツールおよびハードウェア機材の研究開発を行う技術者コミュニティです。  
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[eiviz](https://github.com/MikanseiLaboratory/eiviz)** | Software vision mixer with unlimited M/E. | Rust |
+| **[vmix-utility](https://github.com/MikanseiLaboratory/vmix-utility)** | vMix management and operations support app. | TypeScript |
+| **[OMT Community Tools](https://github.com/MikanseiLaboratory/omt-community-tools)** | Tools for OpenMediaTransport. | Rust |
 
-「完成」の一歩手前にある、荒削りながらも本質的な課題解決を目的としています。  
-2026年3月現在、全メンバーが放送・配信・IT業界の第一線で活動するプロフェッショナルであり、本業の傍ら、技術的探求と現場の最適化を目的として参画しています。
+### Hardware
 
-**[Mikansei Laboratory](https://mikanseilaboratory.github.io/)** is Broadcast/Streaming tool and hardware Research & Development community based in Japan.
-We aim to ship open-source tools that is not complete, but still functional and helpful for productions.
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[Iryx](https://github.com/MikanseiLaboratory/manuals/tree/main/iryx)** | Dedicated vMix control panel. | Hardware |
+| **ATEM IP Control Panel** | Blackmagic Design ATEM control panel. | Hardware |
+| **SDI to OMT Encoder** | SDI/HDMI to OMT encoder. | Hardware |
+| **[ProductionDeck](https://github.com/MikanseiLaboratory/productiondeck)** | Open-source Stream Deck-compatible hardware. | Rust |
 
-**公式X / Official X:** [@MikanseiDev](https://x.com/MikanseiDev)
+### Stream Deck Plugins
 
----
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[streamdeck-studiocoast-vmix](https://github.com/MikanseiLaboratory/streamdeck-studiocoast-vmix)** | vMix (TCP API) control. | Rust |
+| **[streamdeck-bmd-atem](https://github.com/MikanseiLaboratory/streamdeck-bmd-atem)** | Blackmagic Design ATEM control. | Rust |
+| **[streamdeck-obs-websocket](https://github.com/MikanseiLaboratory/streamdeck-obs-websocket)** | OBS WebSocket control. | Rust |
+| **[streamdeck-roland-v160hd](https://github.com/MikanseiLaboratory/streamdeck-roland-v160hd)** | Roland V-160HD control. | Rust |
+| **[streamdeck-roland-v60hd](https://github.com/MikanseiLaboratory/streamdeck-roland-v60hd)** | Roland V-60HD control. | Rust |
+| **[streamdeck-roland-v1-4k](https://github.com/MikanseiLaboratory/streamdeck-roland-v1-4k)** | Roland V-1-4K control. | Rust |
+| **[streamdeck-panasonic-kairos](https://github.com/MikanseiLaboratory/streamdeck-panasonic-kairos)** | Panasonic KAIROS control. | Rust |
+| **[streamdeck-bmd-hyperdeck](https://github.com/MikanseiLaboratory/streamdeck-bmd-hyperdeck)** | Blackmagic Design HyperDeck control. | Rust |
+| **[streamdeck-advanced-http](https://github.com/MikanseiLaboratory/streamdeck-advanced-http)** | Arbitrary HTTP requests. | Go |
 
-### 📡 Products & Hardwares
+### Libraries
 
-#### Products
-
-**[eiviz](https://github.com/MikanseiLaboratory/eiviz)** — Next-generation software vision mixer  
-- **Description:** 現代の技術とUIで開発する次世代の映像スイッチャーソフトウェア。vMixやOBS-Studioのオペレーターのオペレーションを更に1段階押し上げる自由度を提供。オープンコア
-
-**[Iryx](https://github.com/MikanseiLaboratory/iryx-manuals)** — vMix Control panel  
-- **Description:** vMixとの通信・制御を行う専用コントロールパネル。鋭意開発中。2026年内販売予定
-
-**ATEM IP Control Panel** — Blackmagic Design ATEM Small IP Control panel  
-- **Description:** Blackmagic Design ATEMをPC不要で制御するコントロールパネル。鋭意開発中。2026年内販売予定
-
-**SDI to OMT Encoder** — SDI/HDMI to OMT Encoder  
-- **Description:** SDIやHDMIで入力された映像・音声をOMT(OpenMediaTransport)へエンコードするハードウェア。鋭意開発中。
-
-**[ProductionDeck](https://github.com/MikanseiLaboratory/productiondeck)** — StreamDeck compatible hardware  
-- **Description:** StreamDeckのUSB HIDと互換性があるRaspberry Pi picoファームウェア
-
-#### Softwares
-
-**[vmix-utility](https://github.com/MikanseiLaboratory/vmix-utility/)**  
-- **Description:** vMix管理・オペレーションサポートアプリ。 StreamDeckのボタン用URL生成、Blankの自動生成など。
-
-**[omt-community-tools](https://github.com/MikanseiLaboratory/omt-community-tools/)**  
-- **Description:** OpenMediaTransport(OMT) オペレーションサポートアプリ。スタジオモニター、テスト信号送出ソフトウェアなど。
-
-#### StreamDeck Plugins
-
-**[streamdeck-obs-websocket](https://github.com/MikanseiLaboratory/streamdeck-obs-websocket)**  
-- **Description:** OBS WebSocket用StreamDeckプラグイン
-
-**[streamdeck-studiocoast-vmix](https://github.com/MikanseiLaboratory/streamdeck-studiocoast-vmix)**  
-- **Description:** vMix用StreamDeckプラグイン(TCP API)
-
-**[streamdeck-bmd-hyperdeck](https://github.com/MikanseiLaboratory/streamdeck-bmd-hyperdeck)**  
-- **Description:** Blackmagic Design HyperDeck用StreamDeckプラグイン
-
-
-#### Libraries
-
-**[vmix-rs](https://github.com/MikanseiLaboratory/vmix-rs/)**  
-- **Description:** vMix APIとの通信を抽象化するRustクレート
-
-**[vmx-rs](https://github.com/MikanseiLaboratory/vmx-rs/)**  
-- **Description:** vMixで扱われるVMX1コーデックのRust実装。wgpu対応
-
-**[openmediatransport-rs](https://github.com/MikanseiLaboratory/openmediatransport-rs)**  
-- **Description:** OMT(OpenMediaTransport)のRust実装
-
-**[StreamDeckPluginSharp](https://github.com/MikanseiLaboratory/StreamDeckPluginSharp)**  
-- **Description:** StreamDeckプラグインのWebSocket接続やPropertyInspectorの同期を自動的に行うC# SDK [NuGet](https://www.nuget.org/packages/StreamDeckPluginSharp)
-
-**[StreamDeckPluginRust](https://github.com/MikanseiLaboratory/StreamDeckPluginRust)**  
-- **Description:** StreamDeckプラグインのWebSocket接続やPropertyInspectorの同期を自動的に行うRust SDK [crates.io](https://crates.io/crates/streamdeck-plugin)
-
-**[streamdeck-pi-client](https://github.com/MikanseiLaboratory/streamdeck-pi-client)**  
-- **Description:** StreamDeckプラグインのPropertyInspectorをReact hooksで自動的に同期するnpmパッケージ [npmjs.com](https://www.npmjs.com/package/@mikanseilaboratory/streamdeck-pi-client)
-
----
-
-### 🛠️ Tech Stack
-- **Language:** Rust / Go / C# / Swift / TypeScript
-- **Frameworks:** Embassy / tokio / React / Hono 
-
----
-
-### 👥 Members
-- **Shugo Kawamura[FlowingSPDG]** ([@FlowingSPDG](https://github.com/FlowingSPDG)) - *Founder / lead architect / Engineer*
-- **mizuyoukan** ([@mizuyoukanao](https://github.com/mizuyoukanao)) - *Engineer*
-
----
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[vmix-rs](https://github.com/MikanseiLaboratory/vmix-rs)** | Rust library for the vMix API. | Rust |
+| **[vmx-rs](https://github.com/MikanseiLaboratory/vmx-rs)** | VMX1 codec implementation with WGPU support. | Rust |
+| **[openmediatransport-rs](https://github.com/MikanseiLaboratory/openmediatransport-rs)** | OpenMediaTransport implementation for Rust. | Rust |
+| **[StreamDeckPluginSharp](https://github.com/MikanseiLaboratory/StreamDeckPluginSharp)** | C# Stream Deck plugin SDK. | C# |
+| **[StreamDeckPluginRust](https://github.com/MikanseiLaboratory/StreamDeckPluginRust)** | Rust Stream Deck plugin SDK. | Rust |
+| **[streamdeck-pi-client](https://github.com/MikanseiLaboratory/streamdeck-pi-client)** | React bindings for Stream Deck Property Inspectors. | TypeScript |
 
 <p align="right">
-  <i>Unfinished, but functional.</i>
+  <a href="https://github.com/orgs/MikanseiLaboratory/repositories"><strong>Browse all repositories →</strong></a>
 </p>
+
+## Community
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MikanseiLaboratory&theme=tokyonight">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MikanseiLaboratory&theme=default" width="340" alt="Mikansei Laboratory GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MikanseiLaboratory&theme=tokyonight">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MikanseiLaboratory&theme=default" width="340" alt="Mikansei Laboratory top languages by repository">
+  </picture>
+</p>
+
+<p align="center"><sub>Maintained by <a href="https://github.com/FlowingSPDG">@FlowingSPDG</a> and <a href="https://github.com/mizuyoukanao">@mizuyoukanao</a>.</sub></p>
+
+<p align="center"><sub><i>Unfinished, but functional.</i></sub></p>
