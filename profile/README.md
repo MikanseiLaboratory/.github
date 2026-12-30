@@ -29,9 +29,9 @@
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[eiviz](https://github.com/MikanseiLaboratory/eiviz)** | Software vision mixer with unlimited M/E. | Rust |
-| **[vmix-utility](https://github.com/MikanseiLaboratory/vmix-utility)** | vMix management and operations support app. | TypeScript |
+| **[vmix-utility](https://github.com/MikanseiLaboratory/vmix-utility)** | vMix management and operations support app. | Tauri |
 | **[OMT Community Tools](https://github.com/MikanseiLaboratory/omt-community-tools)** | Tools for OpenMediaTransport. | Rust |
-| **[stream-settings](https://github.com/MikanseiLaboratory/stream-settings)** | Automates setup and cleanup of streaming PC settings. | Rust |
+| **[stream-settings](https://github.com/MikanseiLaboratory/stream-settings)** | Automates setup and cleanup of streaming PC settings. | Tauri |
 
 ### Hardware
 
